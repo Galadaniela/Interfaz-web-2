@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+*{  
+    padding: 0;
+    box-sizing: border-box;}
+body {
+    font-family: 'Inter', sans-serif;
+    color: #15163D;
+    line-height: 27.5px;
+    background-image: radial-gradient( circle at    -221px -324px , #5974FF  , white 40%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hamburger {
+    font-size: 18px;
+    cursor: pointer;
+    display: none;
+}
+.logo{
+    width: 70px;
+    height: 40px;
+    top:42px;
+    left: 124px;
+    /* background: blue; */
+}
+a{   
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    width: 350px;
+    height: 28px;
+    top: 48px;
+    margin: 20px;
+    text-decoration: none;
+    color: black;
+}
+h1{
+    font-family: 'Inter', sans-serif;
+    font-size: 58pt;
+    font-weight: 700;
+    color:#15163D;
+}
+p{
+    font-family: 'Inter', sans-serif;
+    font-size: 19pt;
+    font-weight: 300;
+    color: #15163D;
+}
+button{
+    font-family: 'Inter', sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px;
+    color: white;
+    background-color:  #04146C;
+}
+
+.img1{
+    /* width: 500px;
+    height: 300px;
+    top: 170px;
+    left: 726px; */
+  margin-right: 90px;
+    /* padding: auto; */
+  width: 500px;
+  height: auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8%;
+    /* padding: 40px; */
+}
+
+.hero-div h1{
+    line-height: 1.2;
+}
+.hero-div{
+    /* display: flex;
+    flex-direction: column;
+    align-items: flex-start; */
+    /* padding: 40px; */
+    max-width: 50%;
+}
+.hero-div button,
+.contacto-box button{
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    border-style: none;
+    text-align: center;
+    cursor: pointer;
+}
+main{
+    margin-top: 5%;
+}
+.branding-m , 
+.branding-m2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.branding-m2{
+    margin-top: 5%;
+}
+.div-m{
+    display: flex;
+    flex-direction: column;
+    max-width: 50%;
+}
+.div-m h1{
+    line-height: 1.2;
+    margin: 10px;
+}
+.img2{
+width: 500px;
+  height: auto;
+  margin-left: 5%;
+}
+.img3{
+    width: 500px;
+    height: auto;
+   margin-right: 5%;
+   margin-top: 10%;
+}
+
+.testimonios-box{
+    display: flex;
+    /* justify-content: center;  */
+    justify-content: space-around;
+}
+.testimonio {
+   width: 100%;
+   text-align: center;
+   /* background-color: #15163D; */
+}
+.cajas{
+    width: 335px;
+    height: 325px;
+    border-radius: 20px;
+    background: #EFF2FF;
+    text-align: center;
+    box-shadow: 0px 4px 4px 0px #00000040;
+    margin: 10px;
+}
+.cajas p{
+    font-size: 16px;    
+    font-weight: 300;
+    line-height: 130%;
+    letter-spacing: 0%;
+    margin: 20px ;
+    /* background-color: #00000040; */
+    vertical-align: middle;
+    text-align: center;
+    
+}
+.cajas img{
+    height: 150px;
+    width: 150px;
+    margin-top: 10px;
+    border-radius: 100px;
+}
+
+
+.contactos{
+    display: flex;
+    justify-content: space-around;
+} 
+.contactos  img{
+    width: 595px;
+    height: 390px;
+    margin: 10px;
+    margin-top: 20px;
+}
+
+.contacto-box{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    justify-content: center;
+}
+.contacto-box h1{
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 1.2;
+}
+.contacto-box p{
+    font-size: 16px;
+    font-weight: 300;
+   margin-bottom: 20px;
+}
+
+footer{
+width: 1440;
+height: 443;
+background-color: #15163D;
+
+}
+.footer-box{
+    display: flex;
+    margin: 20px;
+    
+}
+.footer-box  p{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 18px;
+    margin: 10px;
+}
+
+.footer-box li{
+color: #FFFFFF;
+font-weight: 300;
+font-size: 16px;
+list-style: none;
+margin-left: 5px;
+}
+.box1{
+    display: flex;
+    flex-direction: column;
+}
+.box1 p{
+    margin: none;
+}
+.box2{
+    margin-left: 50px;
+}
+footer p{
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 300;
+    padding-top: 20px;
+}
+@media (max-width: 576px){
+    html {
+  scroll-behavior: smooth;
+    } 
+   
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    .hamburger{
+        display: block;
+    }
+    .a-href{
+      flex-direction: column;
+      position: absolute;
+      top:60px;
+      right: 20px;
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+       box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+
+       max-width: 0;
+       overflow: hidden;
+       opacity: 0;
+       transition: all 0.4s ease;
+
+    }
+    .menu:hover .a-href{
+        max-width: 300%;
+        opacity: 1;
+    }
+    .hero-div{
+        text-align: center;
+        margin-right: 50px;
+    }   
+    .hero-div h1 span{
+    display: block;
+    text-align: center;
+  }
+  .hero-div p
+  .div-m p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+  }
+  .hero-div h1 ,
+  .div-m h1{
+   font-size: 40px;
+  font-weight: 700;
+  line-height: 100%;
+  text-align: center;
+  line-height: 1.2;
+   }
+   .img1 img,
+   .img2,
+   .img3 ,
+   .img4{
+    width: 100%;      
+    max-width: 320px;  
+    height: auto;     
+    margin-left: 20%;
+   }
+   .img2,
+   .img3{
+    margin-right: 20%;
+   }
+    .branding-m,
+  .branding-m2,
+  .contactos,
+  .testimonios-box {
+    flex-direction: column;
+    text-align: center;
+  }
+  .cajas{
+    width: 90%;
+    height: auto;
+  }
+  .contactos img{
+      width: 100%;
+      height: auto;
+  }
+  h1{
+    font-size: 3rem;
+  } 
+  p{
+    font-size: 1rem;
+  }
+  
+  .testimonios-box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    margin: 40px auto;
+     max-width: 1200px;
+     padding: 20px;
+
+
+  }
+  .testimonio h1{
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+  }
+}
